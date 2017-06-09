@@ -4,7 +4,7 @@ A developer's guide to using the pattern library
 
 ## Dynamic content
 
-If the application has dynamically loaded content a jQuery event will tell all of the pattern library's scripts to reassess everything.  Just fire the `"dqpl:ready"` event like so:
+If the application has dynamically loaded content a custom event will tell all of the pattern library's scripts to reassess everything.  Just fire the `"dqpl:ready"` event like so:
 
 ```js
 // content is now loaded so tell the pattern library...
