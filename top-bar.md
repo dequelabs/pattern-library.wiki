@@ -2,7 +2,7 @@
 
 The top bar is the one and only essential composite in using the pattern library meaning all adaptations of the pattern library require the top bar to be used.
 
-A child of the top bar is the landmarks menu with skip links.  [Skip Links' Documentation](top-bar/SkipLinks.md)
+A child of the top bar is the landmarks menu with skip links.  [Skip Links' Documentation](skip-links)
 
 ## What is needed?
 
