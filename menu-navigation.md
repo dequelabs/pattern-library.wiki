@@ -27,7 +27,7 @@ __NOTE__: Any anchors within menuitems need `tabindex="-1"`.
 __NOTE__: Only 1 level of submenus is supported.  If submenus of submenus is needed, then you can not use the pattern library's menu OR talk with the designer about rethinking the navigation.
 
 
-__NOTE__: If your app uses the sidebar, the (topbar)[composites/TopBar.md] must have a trigger for it (hamburger icon) with `aria-controls` association.
+__NOTE__: If your app uses the sidebar, the (topbar)[topbar] must have a trigger for it (hamburger icon) with `aria-controls` association.
 
 ## Example HTML
 
