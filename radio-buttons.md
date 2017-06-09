@@ -13,9 +13,9 @@ __NOTE__: To make the custom radios behave identically to their native counterpa
 Triggering the `"dqpl:radio:disable"` and `"dqpl:radio:enable"` events on the radio elements will enable or disable the radios and their labels...
 
 ```js
-var $myFirstRadio = jQuery('.dqpl-radio').first();
-// disable it
-$myFirstRadio.trigger('dqpl:radio:disable');
+var myRadio = document.querySelector('.dqpl-radio');
+var e = new Event('dqpl:radio:disable');
+myRadio.dispatchEvent(e);
 ```
 
 
