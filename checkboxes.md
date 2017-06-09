@@ -17,9 +17,9 @@ __NOTE__: To make the custom checkboxes behave identically to their native count
 Triggering the `"dqpl:checkbox:disable"` and `"dqpl:checkbox:enable"` events on the checkbox elements will enable or disable the checkboxes and their labels...
 
 ```js
-var $myFirstCheckbox = jQuery('.dqpl-checkbox').first();
-// disable it
-$myFirstCheckbox.trigger('dqpl:checkbox:disable');
+var myCheckbox = document.querySelector('.dqpl-checkbox');
+var e = new Event('dqpl:checkbox:disable');
+myCheckbox.dispatchEvent(e); // disable the checkbox
 ```
 
 ## Example HTML
