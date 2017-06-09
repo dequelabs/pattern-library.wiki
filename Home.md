@@ -14,7 +14,7 @@ document.dispatchEvent(e);
 
 ## Components
 
-* [Badges](components/Badges.md)
+* [Badges](badges)
 * [Buttons](components/Buttons.md)
 * [Checkboxes](components/Checkboxes.md)
 * [Definition Tooltips](components/DefinitionTooltips.md)
