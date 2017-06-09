@@ -33,3 +33,39 @@ document.dispatchEvent(e);
 
 ## Grid system
 The pattern library comes with the flexbox grid system 'flexboxgrid' (it is included in `cauldron.css`).  You can read it's documentation [here](http://flexboxgrid.com/)
+
+## example markup
+```html
+<body>
+    <div class="dqpl-skip-container" data-skip-to-text="Skip to" data-remove-tabindex-on-blur="true">
+        <a href="#" class="dqpl-skip-link">
+            <span class="dqpl-skip-one">Skip to</span>
+            <span class="dqpl-skip-two">Main content</span>
+        </a>
+    </div>
+    <div class="dqpl-top-bar">
+        <ul role="menubar">
+            <li class="dqpl-menu-trigger" role="menuitem" tabindex="0" aria-label="Menu" aria-controls="dqpl-side-bar" aria-haspopup="true">
+                <div class="fa fa-bars" role="presentation" aria-hidden="true"></div>
+            </li>
+            <li class="home-base" role="menuitem" tabindex="-1">
+                <a href="/" tabindex="-1"><img src="/assets/img/deque-logo-topbar.png" alt="Deque">
+                </a>
+            </li>
+        </ul>
+    </div>
+    <ul class="dqpl-side-bar dqpl-main-nav" id="dqpl-side-bar" role="menu">
+        <li role="menuitem" tabindex="0">Menu item #1</li>
+        <li role="menuitem" tabindex="-1">Menu item #2</li>
+    </ul>
+    <div class="dqpl-scrim" id="dqpl-side-bar-scrim"></div>
+    <div class="dqpl-main-content" role="main" data-skip-to-name="Main Content">
+        <!-- put main content stuff here -->
+    </div>
+  
+    <footer role="contentinfo"></footer>
+  
+    <!-- assuming a build script put cauldron in assets/js/ (just point to whatever path cauldron.js is being served from) -->
+    <script src="/assets/js/cauldron.js"></script>
+</body>
+```
