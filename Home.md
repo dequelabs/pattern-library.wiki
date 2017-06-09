@@ -17,19 +17,19 @@ document.dispatchEvent(e);
 * [Badges](badges)
 * [Buttons](buttons)
 * [Checkboxes](checkboxes)
-* [Definition Tooltips](definition tooltips)
-* [Fields](components/Fields.md)
-* [Links](components/Links.md)
-* [Option Menus](components/OptionMenus.md)
-* [Radio Buttons](components/RadioButtons.md)
-* [Selects](components/Selects.md)
+* [Definition Tooltips](definition-tooltips)
+* [Fields](form-fields)
+* [Links](links)
+* [Option Menus](option-menus)
+* [Radio Buttons](radio-buttons)
+* [Selects](selects)
 
 ## Composites
 
-* [Menu Navigation (side bar)](composites/MenuNavigation.md)
-* [Modals](composites/Modals.md)
-* [Top Bar](composites/TopBar.md)
-    * [Skip Links](composites/top-bar/SkipLinks.md)
+* [Menu Navigation (side bar)](menu-navigation)
+* [Modals](modals)
+* [Top Bar](top-bar)
+* [Skip Links](skip-links)
 
 ## Grid system
 The pattern library comes with the flexbox grid system 'flexboxgrid' (it is included in `cauldron.css`).  You can read it's documentation [here](http://flexboxgrid.com/)
