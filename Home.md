@@ -71,3 +71,7 @@ The pattern library comes with the flexbox grid system 'flexboxgrid' (it is incl
     <script src="/assets/js/pattern-library.js"></script>
 </body>
 ```
+
+## What do I get with the pattern library?
+
+When you install the pattern library you obviously get the javascript and css assets but it also comes with the `variables.less` which is extremely useful because it makes it easy to use stuff like colors / font-sizes / paddings / margins / z-indicies / many many useful mixins that the pattern library uses.
