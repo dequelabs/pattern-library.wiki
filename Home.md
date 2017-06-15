@@ -59,13 +59,14 @@ The pattern library comes with the flexbox grid system 'flexboxgrid' (it is incl
         <li role="menuitem" tabindex="-1">Menu item #2</li>
     </ul>
     <div class="dqpl-scrim" id="dqpl-side-bar-scrim"></div>
-    <div class="dqpl-main-content" role="main" data-skip-to-name="Main Content">
-        <!-- put main content stuff here -->
+    <div class="dqpl-layout">
+        <div class="dqpl-main-content" role="main" data-skip-to-name="Main Content">
+            <!-- put main content stuff here -->
+        </div>
     </div>
-  
     <footer role="contentinfo"></footer>
   
-    <!-- assuming a build script put cauldron in assets/js/ (just point to whatever path cauldron.js is being served from) -->
-    <script src="/assets/js/cauldron.js"></script>
+    <!-- assuming a build script put pattern-library.js in assets/js/ (if not, just point to wherever it is) -->
+    <script src="/assets/js/pattern-library.js"></script>
 </body>
 ```
