@@ -34,7 +34,7 @@ document.dispatchEvent(e);
 ## Grid system
 The pattern library comes with the flexbox grid system 'flexboxgrid' (it is included in `pattern-library.css`).  I suggest reading the [flexgrid documentation](http://flexboxgrid.com/)
 
-## example markup
+## Example Markup
 ```html
 <body>
     <div class="dqpl-skip-container" data-skip-to-text="Skip to" data-remove-tabindex-on-blur="true">
