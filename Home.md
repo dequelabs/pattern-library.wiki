@@ -49,7 +49,8 @@ The pattern library comes with the flexbox grid system 'flexboxgrid' (it is incl
                 <div class="fa fa-bars" role="presentation" aria-hidden="true"></div>
             </li>
             <li class="home-base" role="menuitem" tabindex="-1">
-                <a href="/" tabindex="-1"><img src="/assets/img/deque-logo-topbar.png" alt="Deque">
+                <a href="/" tabindex="-1">
+                    <img src="/assets/img/logo.png" alt="Deque">
                 </a>
             </li>
         </ul>
