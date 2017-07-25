@@ -6,7 +6,7 @@ Modals consist of two things: the modal trigger and the modal dialog.
 
 ### Modal Trigger
 
-The modal trigger should always be a `button` element. It requires a `data-modal` attribute which should be the `id` of the modal that it triggers.  For example, a modal with `id="my-modal"` should have a trigger with `data-modal="my-modal"`
+The modal trigger should always be a `button` element. It requires a `data-dialog-id` attribute which should be the `id` of the modal that it triggers.  For example, a modal with `id="my-modal"` should have a trigger with `data-dialog-id="my-modal"`
 
 
 ### The modal dialog
@@ -15,10 +15,10 @@ The modal dialog should consist of the following:
 
 * the `"dqpl-modal"` class
 * `role="dialog"`
-* and `id` for the trigger to point at in it's `data-modal` attribute
+* and `id` for the trigger to point at in it's `data-dialog-id` attribute
 * Within the `<div class="dqpl-modal" role="dialog"></div>` element:
-  * An element with the `"dqpl-modal-inner"` class
-  * Within `"dqpl-modal-inner"`:
+  * An element with the `"dqpl-dialog-inner"` class
+  * Within `"dqpl-dialog-inner"`:
     * An element with the `"dqpl-modal-header"` which consists of the modal's heading and the close button
       * The close button should be a `<button />` element with the `"dqpl-modal-close"` class
   * A sibling of `"dqpl-modal-header"` should be an element with the `"dqpl-modal-content"`.  This is where all of the modal's content will live.
@@ -45,9 +45,9 @@ $myModal
 ### Simple modal with just text
 The main thing to note here, is that the footer just consists of a single "OK" button.
 ```HTML
-<button class="dqpl-button-secondary" type="button" data-modal="demo-1">Modal with just text</button>
+<button class="dqpl-button-secondary" type="button" data-dialog-id="demo-1">Modal with just text</button>
 <div class="dqpl-modal" role="dialog" id="demo-1">
-  <div class="dqpl-modal-inner">
+  <div class="dqpl-dialog-inner">
     <div class="dqpl-modal-header">
       <h2>Text modal</h2>
       <button class="dqpl-modal-close dqpl-icon" type="button">
@@ -69,9 +69,9 @@ The main thing to note here, is that the footer just consists of a single "OK" b
 The main thing to note here, is that the footer consists of both a "SAVE" and a "CANCEL" button.
 
 ```HTML
-<button class="dqpl-button-secondary" type="button" data-modal="demo-2">Modal with form</button>
+<button class="dqpl-button-secondary" type="button" data-dialog-id="demo-2">Modal with form</button>
 <div class="dqpl-modal" role="dialog" id="demo-2">
-  <div class="dqpl-modal-inner">
+  <div class="dqpl-dialog-inner">
     <div class="dqpl-modal-header">
       <h2>Modal with form</h2>
       <button class="dqpl-modal-close" type="button">
