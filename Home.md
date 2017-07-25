@@ -30,6 +30,7 @@ document.dispatchEvent(e);
 * [Modals](modals)
 * [Top Bar](top-bar)
 * [Skip Links](skip-links)
+* [Tiles](tiles)
 
 ## Grid system
 The pattern library comes with the flexbox grid system 'flexboxgrid' (it is included in `pattern-library.css`).  I suggest reading the [flexgrid documentation](http://flexboxgrid.com/)
