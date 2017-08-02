@@ -29,7 +29,7 @@ If there needs to be a default selected option, simply add a child of the `"dqpl
   <div class="dqpl-label" id="human-label">Are you a human?</div>
   <div class="dqpl-select">
     <div class="dqpl-combobox" role="combobox" tabindex="0" aria-autocomplete="none" aria-owns="human-list" aria-expanded="false" aria-labelledby="human-label" aria-required="true" aria-activedescendant="yes">
-      <div class="dqpl-pseudo-value">18 - 25</div>
+      <div class="dqpl-pseudo-value">Yes</div>
     </div>
     <ul class="dqpl-listbox" role="listbox" id="human-list">
       <li class="dqpl-option" id="yes" role="option">Yes</li>
