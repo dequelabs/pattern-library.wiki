@@ -23,6 +23,7 @@ document.dispatchEvent(e);
 * [Option Menus](option-menus)
 * [Radio Buttons](radio-buttons)
 * [Selects](selects)
+* [Toasts](toasts)
 
 ## Composites
 
