@@ -26,18 +26,16 @@ The modal dialog should consist of the following:
 
 ## API
 
-When a modal is opened, the `"dqpl:modal-open"` event is fired on the modal element.  Similarly, when a modal is closed the `"dqpl:modal-close"` event is fired.
+The custom events `"dqpl:dialog:aria-hide"` and `"dqpl:dialog:aria-show"`are available to be trigged on modal elements. `"dqpl:dialog:aria-hide"` will apply `aria-hidden="true"` to every thing except the modal (and parents of the modal), while `"dqpl:dialog:aria-show"` will revert the `aria-hidden="true"`. 
 
-```js
-var $myModal = jQuery('#my-modal');
+```
+const modal = document.querySelector('.dqpl-modal');
+const e = new CustomEvent('dqpl:dialog:aria-hidden', {
+  bubbles: true,
+  cancelable: false
+});
 
-$myModal
-  .on('dqpl:modal-open', function () {
-    console.log('The modal has been opened!!');
-  })
-  .on('dqpl:modal-close', function () {
-    console.log('The modal has been closed :(');
-  });
+modal.dispatchEvent(e);
 ```
 
 ## Example HTML
