@@ -28,6 +28,10 @@ The modal dialog should consist of the following:
 
 The custom events `"dqpl:dialog:aria-hide"` and `"dqpl:dialog:aria-show"`are available to be trigged on modal elements. `"dqpl:dialog:aria-hide"` will apply `aria-hidden="true"` to every thing except the modal (and parents of the modal), while `"dqpl:dialog:aria-show"` will revert the `aria-hidden="true"`. 
 
+In addition, adding the `"data-force-action="true"` attribute will prevent the dqpl javascript from allowing the modal to be closed via escape keydown.
+
+Also, adding the `"data-no-resize="true"` attribute will prevent the dqpl javascript from responsively resizing the modal content's height.
+
 ```
 const modal = document.querySelector('.dqpl-modal');
 const e = new CustomEvent('dqpl:dialog:aria-hidden', {
