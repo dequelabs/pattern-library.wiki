@@ -16,6 +16,11 @@ The alert dialog should consist of the following:
   * A sibling of `"dqpl-dialog-inner"` should be an element with the `"dqpl-buttons"` class. This is where the main content of the alert will live.
     * Within the `"dqpl-buttons"` you should at least have one `<button class="dqpl-button-primary set" aria-describedby="info">Set</button>`
 
+## API
+
+In addition, adding the `"data-force-action="true"` attribute will prevent the dqpl javascript from allowing the alert to be closed via escape keydown.
+
+Also, adding the `"data-no-resize="true"` attribute will prevent the dqpl javascript from responsively resizing the alert content's height.
 
 ## Example HTML
 
