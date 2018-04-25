@@ -43,3 +43,10 @@ Toggling the display of toasts should be done with fade-ins and fade-outs
 </div>
 <div class="dqpl-scrim-light"></div>
 ```
+
+## Implementation options
+
+There are a couple of recommended ways of implementing the toasts which we leave up to the implementer's discretion...
+
+- If the toast contains interactive items (like links) we recommend that focus is shifted to the toast to give the user the ability to interact with that control without having to tab around to find it.
+- If the toast contains a simple message that gets auto-hidden, we recommend NOT shifting focus and utilizing `role="alert"` which will announce the message to AT.
