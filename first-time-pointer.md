@@ -15,7 +15,7 @@ Within the `dqpl-box` element there should be a close button with the classes `"
     <div class="dqpl-arrow-neck"></div>
   </div>
   <div class="dqpl-box">
-    <button class="dqpl-close fa fa-close" type="button" aria-label="dismiss"></button>
+    <button class="dqpl-ftpo-dismiss fa fa-close" type="button" aria-label="dismiss"></button>
     <div class="dqpl-content" tabindex="-1">
       <h4 id="heading">Welcome to this app</h4>
       <p>You can close this First time point out by pressing esc. Once dismissed you can reload the page to see it again.</p>
