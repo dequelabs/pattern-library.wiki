@@ -1,4 +1,4 @@
-# Selects
+# Selects (versions < 5)
 
 ## What is needed?
 The pattern library's selects are not native `<select />` elements but rather custom ones. For each select the following is required:
