@@ -12,6 +12,13 @@ For each select the following is **required**:
 
 __NOTE__: To make the custom selects behave identically to their native counterparts, the javascript will attach a click listener to the label element which will focus the select control.  This is done by simply having that `"dqpl-label"` (or `"dqpl-label-inline"`) element within the same `"dqpl-field-wrap"` element as the `[aria-haspopup="listbox"]` _button_.  If for some reason the implementation needs to follow a different convention, you can use the `"data-label-id"` attribute to tell the script what your label element is.
 
+### onChange event hook
+A custom `"dqpl:select:change"` event is fired whenever a dqpl select changes.  This means you can handle the change by attaching an event listener like so:
+
+```
+const select = document.getElementById('my-dqpl-select');
+select.addEventListener('dqpl:select:change', () => console.log('change!'));
+```
 
 ### Default selected option
 If there needs to be a default selected option, simply add a child of the `"dqpl-combobox"` with the `"dqpl-pseudo-val"` class and the text of the desired selected option.  In addition, you'll need to set the `"aria-activedescendant"` attribute to the id of the selected option.  For example if you wanted "Yes" to be the default selected option:
